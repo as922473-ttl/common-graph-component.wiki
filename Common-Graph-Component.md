@@ -1,4 +1,3 @@
-# Common Graph Component
 This components are build using [Plotly.JS](https://www.npmjs.com/package/plotly.js). The implementation of this components are required for maintaining uniformity across all the projects.
 
 ## Dependencies
