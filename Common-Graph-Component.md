@@ -194,6 +194,21 @@ export class BarGraphComponent implements OnInit {
 
 ```
 
+### Process of running this sample project
+* **Clone this repository**
+```sh
+git clone https://github.com/as922473-ttl/common-graph-component.git
+```
+* **Install all packages**
+```sh
+npm i
+```
+
+* **Start the local server**
+```sh
+ng serve -o
+```
+
 * #### Git Repository - [https://github.com/as922473-ttl/common-graph-component](https://github.com/as922473-ttl/common-graph-component)
 
 * #### Demo Link - [https://common-gc.surge.sh](https://common-gc.surge.sh)
