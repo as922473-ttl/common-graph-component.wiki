@@ -209,6 +209,8 @@ npm i
 ng serve -o
 ```
 
+### Links
+
 * #### Git Repository - [https://github.com/as922473-ttl/common-graph-component](https://github.com/as922473-ttl/common-graph-component)
 
 * #### Demo Link - [https://common-gc.surge.sh](https://common-gc.surge.sh)
